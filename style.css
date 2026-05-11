@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    background: #0b0b12;
+    color: white;
+    font-family: Arial;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to bottom, rgba(0,0,0,.7), rgba(0,0,0,.9)),
+    url('assets/haerin_bg.jpg');
+    background-size: cover;
+}
+
+.hero h1 {
+    font-size: 60px;
+}
+
+.auth-box {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+    }
+
+form {
+    background: rgba(255,255,255,.05);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #111;
+    border: 1px solid #333;
+    color: white;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #d4a0a0;
+    border: none;
+    cursor: pointer;
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 40px;
+    }
+
+.gallery img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+.message-box {
+    display: flex;
+    justify-content: center;
+}
+
+.messages {
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.card {
+    background: rgba(255,255,255,.05);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.card span {
+    opacity: .5;
+    font-size: 12px;
+}
+
+.welcome {
+    text-align: center;
+    margin-top: 20px;
+}
